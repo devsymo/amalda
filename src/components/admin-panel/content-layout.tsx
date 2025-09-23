@@ -7,9 +7,11 @@ interface ContentLayoutProps {
 
 export function ContentLayout({ title, children }: ContentLayoutProps) {
   return (
-    <div>
+    <div className="h-screen flex flex-col">
       <Navbar title={title} />
-      <div className="container pt-8 pb-8 px-4 sm:px-8">{children}</div>
+      <div className="flex-1 container pt-8 pb-8 px-4 sm:px-8 overflow-hidden">
+        {children}
+      </div>
     </div>
   );
 }
